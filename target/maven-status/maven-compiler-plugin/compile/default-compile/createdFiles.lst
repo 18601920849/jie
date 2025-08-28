@@ -1,0 +1,9 @@
+cn\com\zhanghai\dto\BaseDataQueryDTO.class
+cn\com\zhanghai\common\RestResult.class
+cn\com\zhanghai\common\GlobalExceptionAdvice.class
+cn\com\zhanghai\dto\BatchDeleteDTO.class
+cn\com\zhanghai\service\BaseDataService.class
+cn\com\zhanghai\JieApplication.class
+cn\com\zhanghai\domain\BaseDataDO.class
+cn\com\zhanghai\dto\BaseDataDTO.class
+cn\com\zhanghai\controller\BaseDataController.class

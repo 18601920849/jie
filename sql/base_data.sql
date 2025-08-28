@@ -1,0 +1,22 @@
+CREATE TABLE `base_data` (
+	`id` BIGINT NOT NULL AUTO_INCREMENT COMMENT '主键ID',
+	`date` DATE NOT NULL COMMENT '日期',
+	`summary` VARCHAR(255) COMMENT '摘要',
+	`departure_location` VARCHAR(255) COMMENT '发货地点',
+	`arrival_location` VARCHAR(255) COMMENT '收货地点',
+	`quantity` DECIMAL(10, 2) COMMENT '数量',
+	`unit` VARCHAR(50) COMMENT '单位',
+	`unit_price` DECIMAL(10, 2) COMMENT '单价',
+	`freight` DECIMAL(10, 2) COMMENT '运费',
+	`driver_name` VARCHAR(100) COMMENT '司机姓名',
+	`income_type` VARCHAR(50) COMMENT '收支类型',
+	`license_plate` VARCHAR(50) COMMENT '车牌',
+	`cost_unit_price` DECIMAL(10, 2) COMMENT '成本单价',
+	`cost` DECIMAL(10, 2) COMMENT '成本',
+	`gross_profit` DECIMAL(10, 2) COMMENT '毛利',
+	`remark` TEXT COMMENT '备注',
+	`create_by` VARCHAR(100) COMMENT '创建人',
+	`create_time` DATETIME COMMENT '创建时间',
+	`update_by` VARCHAR(100) COMMENT '修改人',
+	`update_time` DATETIME COMMENT '修改时间'
+) ENGINE = InnoDB CHARSET = utf8mb4 COMMENT '基础数据表';
